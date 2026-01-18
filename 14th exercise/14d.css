@@ -1,0 +1,47 @@
+.side-bar{
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-color: green;
+  color: white;
+  width: 100px;
+}
+
+.page{
+  background-color: rgba(0,0,0,0.4);
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.container{
+  background-color: white;
+  width: 300px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 5px;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 88px;
+}
+
+.l1{
+  font-weight: bold;
+  font-size: 23px;
+  margin-bottom: 11px;
+}
+
+.l2{
+  margin-bottom: 11px;
+}
+
+.butt{
+  cursor: pointer;
+}

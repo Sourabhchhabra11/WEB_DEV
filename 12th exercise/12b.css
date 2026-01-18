@@ -1,0 +1,16 @@
+.flexbox{
+  display: flex;
+  flex-direction: row;
+}
+.lb-1{
+  width: 50px;
+  background-color: lightblue;
+}
+.lp-1{
+  flex: 1;
+  background-color: lightpink;
+}
+.lb-2{
+  width: 75px;
+  background-color: lightblue;
+}

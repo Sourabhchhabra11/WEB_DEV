@@ -1,0 +1,13 @@
+.flexbox{
+  height: 50px;
+  border-width: 1px;
+  border-style: solid;
+  display: flex;
+  flex-direction: row;
+  border-color: rgb(150,150,150);
+  align-items: center;
+  justify-content: space-between;
+}
+.i-1,.i-2{
+  background-color: lightpink;
+}

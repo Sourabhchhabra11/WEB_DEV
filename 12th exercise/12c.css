@@ -1,0 +1,17 @@
+.flexbox{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.i-1{
+  background-color: lightpink;
+}
+.i-2{
+  background-color: lightpink;
+}
+.i-3{
+  background-color: lightpink;
+}
+.i-4{
+  background-color: lightpink;
+}

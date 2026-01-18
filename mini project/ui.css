@@ -1,0 +1,38 @@
+.container{
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  align-items: center;
+  justify-content: center; 
+}
+
+.profile-pict{
+  height: 150px;
+  width: 150px;
+  border-radius: 100px;
+  object-fit: cover;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.name{
+  font-family: roboto;
+  font-size: 24px;
+  color: #555;
+  margin-bottom: 14px;
+}
+
+.contacts{
+  display: flex;
+  flex-direction: row;
+}
+
+.icon{
+  height: 18px;
+  margin-right: 10px;
+}
+
+.bio{
+  color: #555555ca;
+  margin-bottom: 8px;
+}

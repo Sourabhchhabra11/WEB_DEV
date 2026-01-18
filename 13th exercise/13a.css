@@ -1,0 +1,23 @@
+.flexbox{
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+  /* align-items: center; */
+}
+.lightpink{
+  width: 100px;
+  background-color: lightpink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.item-1{
+  background-color: black;
+  color: white;
+}
+
+.lightblue{
+  width: 200px;
+  background-color: lightblue;
+}

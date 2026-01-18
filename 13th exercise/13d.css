@@ -1,0 +1,48 @@
+p{
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.inbox{
+  font-size: 12px;
+  margin-bottom: 10px;
+  color: rgb(150,150,150);
+}
+
+.rows{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.first-l{
+  display: flex;
+  flex-direction: row;
+}
+
+.cat{
+  width: 40px;
+  height: 40px;
+  border-radius: 25px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.l1{
+  font-weight: bold;
+  width: 260px;
+}
+
+.time{
+  font-size: 13px;
+  color: rgb(150,150,150);
+}
+
+.l2{
+  font-weight: bold;
+}
+
+.l3{
+  color: rgb(150,150,150);
+}

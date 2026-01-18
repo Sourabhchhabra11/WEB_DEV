@@ -1,0 +1,23 @@
+.box{
+  position: relative;
+  position: fixed;
+  background-color: grey;
+  height: 180px;
+  width: 320px;
+  bottom: 10px;
+  right: 10px;
+}
+
+.cross{
+  font-family: roboto,arial;
+  position: absolute;
+  background-color: black;
+  color: white;
+  top: -16px;
+  left: -16px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 14px;
+  padding-right: 14px;
+  border-radius: 70px;
+}

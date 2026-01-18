@@ -1,0 +1,34 @@
+ div{
+  text-align: centre;
+ }
+ .google{
+      width: 215px;
+      margin-left: 230px;
+    }
+    .search-box{
+      margin-top: 5px;
+      margin-left: 90px;
+      width: 470px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      padding-left: 16px;
+      font-size: 15px;
+      font-weight: 500;
+      border-radius: 50px;
+      border: none;
+      box-shadow: 0px 1px 6px rgba(0, 0, 0, 0.24);
+      margin-bottom: 32px;
+    }
+    .gsearch{
+      margin-left: 178px;
+    }
+    .gsearch,.quote{
+      padding-top: 13px;
+      padding-bottom: 13px;
+      margin-right: 12px;
+      padding-left: 18px;
+      padding-right: 18px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }

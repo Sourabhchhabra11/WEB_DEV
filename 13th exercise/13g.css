@@ -1,0 +1,78 @@
+p{
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.container{
+  display: flex;
+  flex-direction: row;
+  width: 480px;
+}
+
+.cat{
+  height: 50px;
+  width: 50px;
+  border-radius: 25px;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.l1{
+  display: flex;
+  flex-direction: row;
+}
+
+.name{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.trade-mark{
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(77, 76, 76);
+}
+
+.details{
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 4px;
+  font-size: 17px;
+}
+
+.link{
+  display: flex;
+  flex-direction: row;
+  margin-top: 12px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(200, 200, 200);
+  border-radius: 12px;  
+  overflow: hidden;
+}
+
+.box{
+  height: 80px;
+  width: 80px;
+  background-color: rgb(200, 200, 200);
+  /* border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px; */
+}
+
+.main-obj{
+  margin-top: 12px;
+  margin-left: 8px;
+  width: 250px;
+}
+
+.website{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  color: rgb(77, 76, 76);
+}
+
+.brief{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+}

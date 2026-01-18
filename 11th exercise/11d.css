@@ -1,0 +1,48 @@
+p{
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.overall{
+  display: grid;
+  grid-template-columns: 165px 165px 165px;
+  column-gap: 20px;
+  box-shadow: 0px 5px 7px rgba(0, 0, 0, 0.422);
+}
+.cat{
+  width: 165px;
+  height: 170px;
+  object-fit: cover;
+}
+.puppy{
+  width: 25px;
+  border-radius: 50px;
+}
+.mid-section{
+  display: grid;
+  grid-template-columns: 40px 150px;
+  align-items: center;
+  margin-bottom: 9px;
+}
+.friends{
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.722);
+}
+.name{
+  font-weight: bold;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.Add-button{
+  background-color: rgb(66, 118, 221);
+  color: white;
+  border: none;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  padding-left: 17px;
+  padding-right: 17px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}

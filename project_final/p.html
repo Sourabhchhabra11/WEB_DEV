@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuguBugu - Forest Adventure</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Audio Controls -->
+    <div class="audio-controls">
+        <button id="toggleSound" class="sound-btn active">
+            <i class="fas fa-volume-up"></i>
+        </button>
+        <button id="toggleMusic" class="music-btn active">
+            <i class="fas fa-music"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="bee-logo"></div>
+                <span class="logo-text">BuguBugu</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Forest</a>
+                <a href="#" class="nav-link">Garden</a>
+                <a href="#" class="nav-link">Festivals</a>
+                <a href="#" class="nav-link">Parent Mode</a>
+            </div>
+            <div class="nav-buttons">
+                <button class="btn-login">Login</button>
+                <button class="btn-signup">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Game Container -->
+    <div class="game-container">
+        <!-- Language Selection -->
+        <div class="language-selector">
+            <button class="lang-btn active" data-lang="english">English</button>
+            <button class="lang-btn" data-lang="hindi">Hindi</button>
+            <button class="lang-btn" data-lang="spanish">Spanish</button>
+            <button class="lang-btn" data-lang="french">French</button>
+            <button class="lang-btn" data-lang="german">German</button>
+        </div>
+
+        <!-- Forest Scene -->
+        <div class="forest-scene" id="forestScene">
+            <!-- Background Elements -->
+            <div class="tree tree-1"></div>
+            <div class="tree tree-2"></div>
+            <div class="tree tree-3"></div>
+            <div class="bush bush-1"></div>
+            <div class="bush bush-2"></div>
+            
+            <!-- Interactive Characters -->
+            <div class="character bugu" id="bugu">
+                <div class="bee-body">
+                    <div class="bee-stripes"></div>
+                    <div class="bee-wings"></div>
+                    <div class="bee-face">
+                        <div class="bee-eyes"></div>
+                        <div class="bee-mouth"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="character deer" id="deer" data-animal="deer">
+                <div class="deer-body">
+                    <div class="deer-antlers"></div>
+                    <div class="deer-ears"></div>
+                    <div class="deer-face"></div>
+                    <div class="deer-legs"></div>
+                </div>
+            </div>
+
+            <div class="character rabbit" id="rabbit" data-animal="rabbit">
+                <div class="rabbit-body">
+                    <div class="rabbit-ears"></div>
+                    <div class="rabbit-face"></div>
+                    <div class="rabbit-paws"></div>
+                </div>
+            </div>
+
+            <div class="character bird" id="bird" data-animal="bird">
+                <div class="bird-body">
+                    <div class="bird-wings"></div>
+                    <div class="bird-beak"></div>
+                    <div class="bird-tail"></div>
+                </div>
+            </div>
+
+            <div class="character squirrel" id="squirrel" data-animal="squirrel">
+                <div class="squirrel-body">
+                    <div class="squirrel-tail"></div>
+                    <div class="squirrel-ears"></div>
+                    <div class="squirrel-paws"></div>
+                </div>
+            </div>
+
+            <div class="flower flower-1" data-animal="flower"></div>
+            <div class="flower flower-2" data-animal="flower"></div>
+            <div class="flower flower-3" data-animal="flower"></div>
+
+            <!-- Speech Bubbles -->
+            <div class="speech-bubble bugu-speech" id="buguSpeech">
+                <div class="speech-content"></div>
+                <div class="speech-tail"></div>
+            </div>
+
+            <div class="speech-bubble animal-speech" id="animalSpeech">
+                <div class="speech-content"></div>
+                <div class="speech-tail"></div>
+            </div>
+        </div>
+
+        <!-- Game Controls -->
+        <div class="game-controls">
+            <div class="mission-tracker">
+                <h3>Bugu's Mission</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="pollinationProgress"></div>
+                </div>
+                <p>Pollinate flowers: <span id="flowerCount">0</span>/5</p>
+            </div>
+
+            <div class="interaction-buttons">
+                <button class="action-btn" id="flyBtn">Fly</button>
+                <button class="action-btn" id="buzzBtn">Buzz</button>
+                <button class="action-btn" id="collectBtn">Collect Pollen</button>
+            </div>
+        </div>
+
+        <!-- Character Info Panel -->
+        <div class="info-panel" id="infoPanel">
+            <div class="info-header">
+                <h3 id="characterName"></h3>
+                <button class="close-btn" id="closeInfo">&times;</button>
+            </div>
+            <div class="info-content">
+                <div class="character-image" id="characterImage"></div>
+                <p id="characterDescription"></p>
+                <div class="character-facts">
+                    <h4>Fun Facts:</h4>
+                    <ul id="characterFacts"></ul>
+                </div>
+                <button class="learn-more-btn" id="learnMore">Learn More</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/audio.js"></script>
+    <script src="js/chara.js"></script>
+    <script src="js/inter.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

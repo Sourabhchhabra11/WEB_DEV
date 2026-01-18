@@ -1,0 +1,31 @@
+p{
+  font-family: Arial;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  margin-left: 14px;
+}
+.container{
+  border-width: 2px;
+  border-style: solid;
+  width: 300px;
+  border-color: rgba(150, 150, 150, 0.347);
+  border-radius: 6px;
+}
+.flexbox{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-right: 14px;
+}
+.Notifications{
+  background-color: rgb(49, 109, 245);
+  padding-left: 9px;
+  padding-right: 9px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+}
